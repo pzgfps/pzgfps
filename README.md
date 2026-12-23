@@ -1,4 +1,4 @@
-# 🇯🇵 Olá, eu sou Pedro Zagato
+# Pedro Zagato
 
 **Desenvolvedor Full-Stack**
 
