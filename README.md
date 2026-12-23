@@ -1,16 +1,10 @@
 # 🇯🇵 Olá, eu sou Pedro Zagato
 
-**`Desenvolvedor Backend | Estudando para criar projetos reais e funcionais.`**
+**`Desenvolvedor Full-Stack**
 
-Sou formado em Técnico em Informático Integrado ao Ensino Médio e, atualmente, estou cursando Análise e Desenvolvimento de Sistemas pelo Instituto Federal.
+Sou Técnico em Informática e, atualmente, estou cursando Análise e Desenvolvimento de Sistemas pelo IFPR.
 
-Acredito que o melhor jeito de aprender é aplicando na prática. Por isso, foco meus estudos em criar produtos reais que possam oferecer valor a qualquer lugar.
-
-📊 Atualmente explorando: Java, Python, C.
-
-🛠️ Background técnico: Atuei na área de Service Desk prestando suporte técnico a usuários de uma empresa multinacional do setor de energia.
-
-💡 Buscando aplicar para a área de desenvolvimento para resolver problemas reais de mercado.
+Estou estudando: Java, Python, C e Banco de Dados Relacionais
 
   <a href = "mailto:pzg.ogasawara@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
     <a href="https://www.linkedin.com/in/pedro-zagato-java/"
@@ -24,7 +18,7 @@ Acredito que o melhor jeito de aprender é aplicando na prática. Por isso, foco
    </p>
 
 ---
-### 🤖 Linguagens e tecnologias
+###  Linguagens e tecnologias que eu já estudei ou estudo
 
 <p align="left">
   <!-- Substitua ou adicione as tecnologias que você utiliza. Ícones do devicon.dev -->
@@ -43,7 +37,7 @@ Acredito que o melhor jeito de aprender é aplicando na prática. Por isso, foco
 
 ---
 
-### 📊 Estatísticas
+### Estatísticas
 
 <p align="left">
   <img
