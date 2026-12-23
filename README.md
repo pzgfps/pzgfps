@@ -7,7 +7,7 @@ Sou Técnico em Informática e, atualmente, estou cursando Análise e Desenvolvi
 Estou estudando: Java, Python, C e Banco de Dados Relacionais
 
 <p>
-  <img width="682" height="384" alt="599d0d9ed46bee9838cf52f59c0ee0fb" src="https://i.pinimg.com/originals/81/a0/f8/81a0f8d43360f6ccb5ba74504d94770a.gif" />
+  <img width="682" height="384" alt="177bc652-f003-4059-9647-9e23f120225d" src="https://github.com/user-attachments/assets/fbe98c62-2b97-4fb4-8cce-758178b3dc92" />
 </p>
 
   <a href = "mailto:pzg.ogasawara@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
