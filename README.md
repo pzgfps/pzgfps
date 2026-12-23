@@ -6,6 +6,10 @@ Sou Técnico em Informática e, atualmente, estou cursando Análise e Desenvolvi
 
 Estou estudando: Java, Python, C e Banco de Dados Relacionais
 
+<p>
+  <img width="682" height="384" alt="599d0d9ed46bee9838cf52f59c0ee0fb" src="https://i.pinimg.com/originals/81/a0/f8/81a0f8d43360f6ccb5ba74504d94770a.gif" />
+</p>
+
   <a href = "mailto:pzg.ogasawara@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
     <a href="https://www.linkedin.com/in/pedro-zagato-java/"
         target="_blank">
