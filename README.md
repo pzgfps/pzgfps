@@ -1,6 +1,6 @@
 # 🇯🇵 Olá, eu sou Pedro Zagato
 
-**`Desenvolvedor Full-Stack**
+**Desenvolvedor Full-Stack**
 
 Sou Técnico em Informática e, atualmente, estou cursando Análise e Desenvolvimento de Sistemas pelo IFPR.
 
@@ -33,20 +33,4 @@ Estou estudando: Java, Python, C e Banco de Dados Relacionais
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50" alt="Git" align="middle" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="50" alt="GitHub" align="middle" />
-</p>
-
----
-
-### Estatísticas
-
-<p align="left">
-  <img
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=pzgfps&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-    width="420"
-  />
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=pzgfps&layout=compact&theme=tokyonight&locale=pt-br"
-    width="390"
-  />
 </p>
